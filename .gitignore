@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.uv/
+.mypy_cache/
+.flake8_cache/
+data/output/
+.DS_Store
+.vscode/
+.idea/
+
